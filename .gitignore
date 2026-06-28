@@ -1,0 +1,10 @@
+node_modules
+dist
+dist-ssr
+*.local
+.vite
+.DS_Store
+
+# Keep private planning material out of the public repo
+AI-Native-OS_Requirements_v0.1.md
+design_handoff_hub_ai_native_os/

@@ -2,9 +2,11 @@
 
 ## Opening Hub
 
-Hub runs in your web browser. Open the address provided by whoever set up the preview for you
-(by default that's **http://localhost:5180**). There's no install, no account, and no sign-in —
-you land straight in the workspace.
+Hub runs in your web browser — just open the link:
+
+### 👉 https://valckem.github.io/hub-ai-native-os/
+
+There's no install, no account, and no sign-in; you land straight in the workspace.
 
 > Works in any modern browser (Chrome, Edge, Firefox, Safari).
 

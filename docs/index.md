@@ -4,6 +4,8 @@ Welcome to **Hub**, an AI-native operating layer: a single, calm workspace where
 capture and think while background AI agents do the legwork and surface decisions to
 one human-in-the-loop queue.
 
+> **Live preview:** https://valckem.github.io/hub-ai-native-os/
+
 > **Status:** this is a high-fidelity, clickable **prototype**. The interface is complete
 > and faithful to the design, but it runs on **mock data** — there is no backend, no real
 > AI, and nothing is saved between page reloads. See

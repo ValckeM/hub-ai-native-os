@@ -1,5 +1,7 @@
 # Hub — AI-Native Operating Layer (prototype implementation)
 
+**Live preview:** https://valckem.github.io/hub-ai-native-os/
+
 A faithful, clickable recreation of the **Hub** design prototype as a React + TypeScript + Vite SPA.
 See `AI-Native-OS_Requirements_v0.1.md` for the product vision and
 `design_handoff_hub_ai_native_os/` for the original design reference.
